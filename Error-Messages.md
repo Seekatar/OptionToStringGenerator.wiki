@@ -1,14 +1,20 @@
 # Error and Warning Messages
 
-## SEEK001 Missing or invalid regex parameter -- Error
+## SEEK001 Missing or invalid regex parameter
+
+Severity: Error
 
 When using the `OptionRegex` attribute you must supply the `Regex` parameter. Also, it must be a valid regular expression. In the latter case the error message will indicate why it is invalid.
 
-## SEEK002 Multiple format attributes -- Warning
+## SEEK002 Multiple format attributes
+
+Severity: Warning
 
 Only one `Option*` attribute may be used on a property. This is a warning, and the last attribute will be used.
 
-## SEEK003 No properties found -- Warning
+## SEEK003 No properties found
+
+Severity: Warning
 
 A class marked with `OptionsToString` has no public properties. Just the class name a `No properties to display` will be in the output.
 
