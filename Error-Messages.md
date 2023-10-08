@@ -18,6 +18,12 @@ Severity: Warning
 
 A class marked with `OptionsToString` has no public properties. Just the class name a `No properties to display` will be in the output.
 
+## SEEK004 Member in Title not found
+
+Severity: Warning
+
+The `Title` property was used, but one of the members specified in the string was not found.
+
 
 
 
