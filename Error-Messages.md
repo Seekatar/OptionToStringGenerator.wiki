@@ -24,6 +24,15 @@ Severity: Warning
 
 The `Title` property was used, but one of the members specified in the string was not found.
 
+## SEEK005 Private classes can't be used
+
+Severity: Warning
+
+A class marked with `OptionsToString` is `private`
+
+
+
+
 
 
 
