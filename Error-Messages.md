@@ -48,18 +48,6 @@ Severity: Error
 
 An `OutputProperty*` attribute is on a property that has an invalid type for the generator
 
-## SEEK009 Invalid Type for Property
-
-Severity: Error
-
-An `OutputProperty*` attribute is on a property that has an invalid type for the generator
-
-## SEEK008 Invalid Type for Property
-
-Severity: Error
-
-An `OutputProperty*` attribute is on a property that has an invalid type for the generator
-
 ## SEEK009 Missing method for provider
 
 Severity: Error
