@@ -47,3 +47,27 @@ An `OutputProperty*` attribute must have a non-empty first parameter (Name)
 Severity: Error
 
 An `OutputProperty*` attribute is on a property that has an invalid type for the generator
+
+## SEEK009 Invalid Type for Property
+
+Severity: Error
+
+An `OutputProperty*` attribute is on a property that has an invalid type for the generator
+
+## SEEK008 Invalid Type for Property
+
+Severity: Error
+
+An `OutputProperty*` attribute is on a property that has an invalid type for the generator
+
+## SEEK009 Missing method for provider
+
+Severity: Error
+
+An `OutputFormatProvider` method name parameter was not found on the type
+
+## SEEK010 Invalid provider signature
+
+Severity: Error
+
+An `OutputFormatProvider` method doesn't have the proper signature. The error message should show the correct syntax, which must be like `public static string MethodName(PropertyType)`
